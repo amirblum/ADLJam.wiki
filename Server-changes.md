@@ -1,0 +1,1 @@
+1) Define api for new game modes
